@@ -1,0 +1,179 @@
+{
+  "include": [
+    "Q1061621",
+    "Q4119402",
+    "Q6562520",
+    "Q626031",
+    "Q7684735",
+    "Q310751",
+    "Q287731"
+  ],
+  "exclude": {
+    "Q48584": "Rosetta Stone: an object in the British Museum, not a place",
+    "Q798844": "Badari culture: an archaeological culture, not a place",
+    "Q978503": "Temple of Taffeh: now in Leiden, Netherlands",
+    "Q1140249": "Temple of Debod: now in Madrid, Spain",
+    "Q1262502": "Merimde culture: an archaeological culture, not a place",
+    "Q32276": "SS Thistlegorm: a shipwreck",
+    "Q499365": "HMS Defender: a shipwreck",
+    "Q1266243": "SS Dunraven: a shipwreck",
+    "Q765017": "Saladin Corridor: a border strip, not a place to visit",
+    "Q7606969": "Stela of Queen Tetisheri: a museum object, not a place",
+    "Q11917108": "Debeira: a site in Sudan",
+    "Q4923872": "Nubian Monuments from Abu Simbel to Philae: a World Heritage listing, not a place",
+    "Q1175856": "Memphis and its Necropolis: a World Heritage listing, not a place",
+    "Q45687": "Dream Stele: a stela between the paws of the Great Sphinx",
+    "Q1419777": "Famine Stela: an inscription on Sehel Island",
+    "Q21051277": "Stela of Shellal: a stela displayed at another site",
+    "Q111151800": "Cairo Citadel Clock: a clock inside the Citadel",
+    "Q7201222": "Planetarium Science Center: a department of Bibliotheca Alexandrina",
+    "Q17166590": "Karnak Visitor Center: a facility of Karnak",
+    "Q12244326": "Institute of Arab Manuscripts: a research institute, not a place to visit",
+    "Q1232190": "Institut d'Egypte: a learned society, not a place to visit",
+    "Q22935810": "AUC Libraries and Learning Technologies: a university library service",
+    "Q122979268": "Helwan Library: a neighbourhood public library",
+    "Q7230979": "Port Tewfik Memorial: destroyed",
+    "Q286446": "Al-Azhar Park: a public park, no category fits",
+    "Q12207361": "Faiyum Zoo: a zoo, no category fits",
+    "Q2509245": "Giza Zoo: a zoo, no category fits",
+    "Q28419476": "Hurghada Grand Aquarium: an aquarium, no category fits",
+    "Q141298543": "Ancient Thebes with its Necropolis: a World Heritage listing, not a place"
+  },
+  "fields": {
+    "Q1061621": {
+      "category": "market"
+    },
+    "Q6562520": {
+      "name": "Wadi El Rayan"
+    },
+    "Q7684735": {
+      "category": "ancient-site"
+    },
+    "Q1724581": {
+      "governorate": "ismailia"
+    },
+    "Q3105444": {
+      "governorate": "red-sea"
+    },
+    "Q3437556": {
+      "governorate": "red-sea"
+    },
+    "Q4025931": {
+      "governorate": "south-sinai"
+    },
+    "Q22935685": {
+      "governorate": "red-sea"
+    },
+    "Q28375898": {
+      "governorate": "red-sea"
+    },
+    "Q28376034": {
+      "governorate": "alexandria"
+    },
+    "Q115161312": {
+      "governorate": "south-sinai"
+    },
+    "Q402041": {
+      "governorate": "sohag"
+    },
+    "Q614684": {
+      "governorate": "cairo"
+    },
+    "Q1569654": {
+      "governorate": "giza"
+    },
+    "Q310751": {
+      "name": "El Quseir",
+      "category": "city"
+    },
+    "Q287731": {
+      "category": "temple"
+    },
+    "Q245062": {
+      "category": "temple"
+    },
+    "Q522862": {
+      "name": "Karnak"
+    },
+    "Q1988240": {
+      "name": "Citadel of Saladin"
+    },
+    "Q1427051": {
+      "category": "temple"
+    },
+    "Q3162408": {
+      "category": "temple"
+    },
+    "Q4843911": {
+      "category": "oasis"
+    },
+    "Q22919968": {
+      "category": "tomb"
+    },
+    "Q51885950": {
+      "category": "tomb"
+    },
+    "Q16161233": {
+      "category": "monument"
+    },
+    "Q12217224": {
+      "category": "market"
+    },
+    "Q12191277": {
+      "category": "museum"
+    },
+    "Q287872": {
+      "governorate": "minya"
+    },
+    "Q586630": {
+      "governorate": "minya"
+    },
+    "Q668973": {
+      "governorate": "minya"
+    },
+    "Q834302": {
+      "governorate": "minya"
+    },
+    "Q922009": {
+      "governorate": "minya"
+    },
+    "Q1107751": {
+      "governorate": "minya"
+    },
+    "Q1115948": {
+      "governorate": "minya"
+    },
+    "Q1214008": {
+      "governorate": "minya"
+    },
+    "Q1245777": {
+      "governorate": "minya"
+    },
+    "Q3531185": {
+      "governorate": "minya"
+    },
+    "Q3992612": {
+      "governorate": "minya"
+    },
+    "Q4740308": {
+      "governorate": "minya"
+    },
+    "Q4740310": {
+      "governorate": "minya"
+    },
+    "Q7818629": {
+      "governorate": "minya"
+    },
+    "Q19368310": {
+      "governorate": "minya"
+    },
+    "Q19368311": {
+      "governorate": "minya"
+    },
+    "Q20311291": {
+      "governorate": "minya"
+    }
+  },
+  "chapters": [],
+  "gems": []
+}

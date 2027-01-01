@@ -1,0 +1,43 @@
+{
+  "name": "masrtrail",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "predev": "node -e \"require('fs').cpSync('node_modules/maplibre-gl/dist/maplibre-gl-worker.mjs','public/maplibre/maplibre-gl-worker.mjs')\"",
+    "dev": "next dev",
+    "prebuild": "node -e \"require('fs').cpSync('node_modules/maplibre-gl/dist/maplibre-gl-worker.mjs','public/maplibre/maplibre-gl-worker.mjs')\"",
+    "build": "next build",
+    "postbuild": "node scripts/check-routes.ts",
+    "lint": "eslint .",
+    "format": "prettier --write src tests scripts",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "import": "npm run import:places && npm run import:text && npm run import:images && npm run build:data",
+    "import:places": "node scripts/import-places.ts",
+    "import:text": "node scripts/import-text.ts",
+    "import:images": "node scripts/import-images.ts",
+    "build:data": "node scripts/build-data.ts",
+    "validate:data": "node scripts/validate-data.ts"
+  },
+  "dependencies": {
+    "@vercel/analytics": "2.0.1",
+    "@vercel/speed-insights": "2.1.1",
+    "maplibre-gl": "6.23.1",
+    "next": "16.5.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "4.3.5",
+    "@types/node": "24.19.5",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "eslint": "9.39.5",
+    "eslint-config-next": "16.5.3",
+    "prettier": "3.10.3",
+    "sharp": "0.35.6",
+    "tailwindcss": "4.3.5",
+    "typescript": "6.0.3",
+    "vitest": "5.1.2"
+  }
+}

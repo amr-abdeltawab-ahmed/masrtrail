@@ -1,0 +1,140 @@
+@import "tailwindcss" source("..");
+
+@theme {
+  --color-sand: #ede5d6;
+  --color-ink: #1c1812;
+  --color-night: #0c1d22;
+  --color-cream: #f6efe2;
+  --color-gold: #e0b271;
+  --color-teal: #0b5a69;
+  --color-mist: #c9d4d0;
+  --breakpoint-tab: 47.5625rem; /* 761px */
+  --breakpoint-wide: 67.5625rem; /* 1081px */
+  --spacing-gutter: clamp(24px, 4.5vw, 64px);
+}
+
+/* inline: these point at variables that change with the theme or are set on <html> by next/font */
+@theme inline {
+  --color-ground: var(--ground);
+  --color-text: var(--text);
+  --color-accent: var(--accent);
+  --font-display: var(--font-marcellus), Georgia, serif;
+  --font-sans: var(--font-alexandria), system-ui, sans-serif;
+  --font-arabic: var(--font-amiri), serif;
+}
+
+:root {
+  color-scheme: light;
+  --ground: var(--color-sand);
+  --text: var(--color-ink);
+  --accent: var(--color-teal);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --ground: var(--color-night);
+    --text: var(--color-cream);
+    --accent: var(--color-gold);
+  }
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --ground: var(--color-night);
+  --text: var(--color-cream);
+  --accent: var(--color-gold);
+}
+
+@layer base {
+  body {
+    background: var(--ground);
+    color: var(--text);
+    font-family: var(--font-sans);
+    font-weight: 300;
+    line-height: 1.65;
+    font-size: 17px;
+  }
+
+  h1,
+  h2 {
+    font-weight: 400;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation: none !important;
+      transition: none !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+@layer components {
+  /* A section that is dark in both themes */
+  .on-dark {
+    --accent: var(--color-gold);
+    color: var(--color-cream);
+  }
+
+  .hero-shade {
+    background: linear-gradient(
+      180deg,
+      rgb(8 20 24 / 0.66) 0%,
+      rgb(8 20 24 / 0.6) 8%,
+      rgb(8 20 24 / 0) 20%,
+      rgb(8 20 24 / 0) 30%,
+      rgb(8 20 24 / 0.52) 50%,
+      rgb(8 20 24 / 0.62) 62%,
+      rgb(8 20 24 / 0.9) 100%
+    );
+  }
+
+  .side-shade {
+    background: linear-gradient(
+      90deg,
+      rgb(var(--shade) / 0) var(--from),
+      rgb(var(--shade) / 0.86) var(--to)
+    );
+  }
+
+  .map-panel {
+    background: linear-gradient(
+      90deg,
+      rgb(12 29 34 / 0.94) 0%,
+      rgb(12 29 34 / 0.88) 78%,
+      rgb(12 29 34 / 0) 100%
+    );
+  }
+
+  @media (max-width: 1080px) {
+    .map-panel {
+      background: var(--color-night);
+    }
+
+    /* the text column reaches into the unshaded half here */
+    .side-shade {
+      background: rgb(8 18 24 / 0.68);
+    }
+  }
+
+  @media (max-width: 760px) {
+    .hero-shade {
+      background: linear-gradient(
+        180deg,
+        rgb(8 20 24 / 0.66) 0%,
+        rgb(8 20 24 / 0.6) 8%,
+        rgb(8 20 24 / 0) 18%,
+        rgb(8 20 24 / 0.62) 44%,
+        rgb(8 20 24 / 0.92) 100%
+      );
+    }
+  }
+}

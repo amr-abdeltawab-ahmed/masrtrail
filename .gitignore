@@ -1,0 +1,21 @@
+node_modules
+.next
+out
+.cache
+.env
+.env.local
+*.tsbuildinfo
+next-env.d.ts
+public/maplibre/
+coverage/
+test-results/
+playwright-report/
+*.log
+.idea/
+.vscode/
+.DS_Store
+*:Zone.Identifier
+
+# Kept on this machine only
+/design/
+/handoff/

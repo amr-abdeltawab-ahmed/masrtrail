@@ -1,0 +1,17 @@
+name: masrtrail
+
+services:
+  web:
+    build:
+      context: .
+      args:
+        NEXT_PUBLIC_SITE_URL: ${NEXT_PUBLIC_SITE_URL:-}
+    image: masrtrail-web
+    mem_limit: 128m
+    ports:
+      - "${BIND_ADDRESS:-127.0.0.1}:${WEB_PORT:-8095}:8080"
+    healthcheck:
+      test: ["CMD", "wget", "-q", "--spider", "http://127.0.0.1:8080/"]
+      interval: 5s
+      retries: 6
+    restart: unless-stopped
